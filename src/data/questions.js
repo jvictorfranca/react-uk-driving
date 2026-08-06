@@ -625,3 +625,5 @@ const questions = [
   explanation: "Safe driving protects you and everyone else on the road."
 },
 ]
+
+export default questions
