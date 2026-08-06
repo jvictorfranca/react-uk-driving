@@ -1,4 +1,5 @@
 import QuestionHeader from "./QuestionHeader"
+import QuestionText from "./QuestionText"
 import { Card } from "./ui/Card"
 
 const QuestionView = ({
@@ -17,6 +18,13 @@ const QuestionView = ({
                 totalQuestions={totalQuestions}
                 timeLeft={timeLeft}
             />
+
+            <div style={{display: "flex", gap: "5px", flexDirection:"row"}}>
+                <div style={{flex: 1}}>
+                    <QuestionText
+                     text={q.question} as="p"/>
+                </div>
+            </div>
             Card content
 
         </Card>
