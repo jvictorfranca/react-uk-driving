@@ -1,8 +1,8 @@
 import "./Button.css"
 
-export const Button = ({children}) => {
+export const Button = ({children, selected, onClick}) => {
     return (
-        <button>
+        <button onClick={onClick} className={`button ${selected ? "selected" : "outline"}`}>
             {children}
         </button>
     )

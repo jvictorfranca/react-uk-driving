@@ -1,3 +1,4 @@
+import AnswerOptions from "./AnswerOptions"
 import QuestionHeader from "./QuestionHeader"
 import QuestionText from "./QuestionText"
 import { Card } from "./ui/Card"
@@ -11,6 +12,7 @@ const QuestionView = ({
     timeLeft,
     dispatch,
 }) => {
+
     return (
         <Card>
             <QuestionHeader 
@@ -24,8 +26,14 @@ const QuestionView = ({
                     <QuestionText
                      text={q.question} as="p"/>
                 </div>
+
+                <AnswerOptions
+                options={q.options}
+                selectedIndex={selectedAnswer}
+                onSelect={onAnswer}
+                />
+
             </div>
-            Card content
 
         </Card>
     )

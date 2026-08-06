@@ -25,6 +25,10 @@ function App() {
 
   const q = questions[state.currentQuestion]
 
+  const handleAnswer = (index) => {
+    dispatch({type: "ANSWER", payload: index})
+  }
+
   const questionView =  (
     <QuestionView 
     q={q}
@@ -32,8 +36,7 @@ function App() {
     totalQuestions={questions.length}
     selectedAnswer={state.answers[state.currentQuestion]}
     timeLeft={state.timeLeft}
-
-    onAnswer = { () => {}}
+    onAnswer={handleAnswer}
 
     dispatch = {dispatch}
 
@@ -58,19 +61,6 @@ function App() {
 
     <div style={{display: "flex", gap: "5px", flexWrap: "wrap"}}>
 
-
-      <button onClick={() => dispatch({type: "ANSWER", payload: 0})}>
-        ANSWER 0
-      </button>
-          <button onClick={() => dispatch({type: "ANSWER", payload: 1})}>
-        ANSWER 1
-      </button>
-          <button onClick={() => dispatch({type: "ANSWER", payload: 2})}>
-        ANSWER 2
-      </button>
-          <button onClick={() => dispatch({type: "ANSWER", payload: 3})}>
-        ANSWER 3
-      </button>
 
       <button onClick={() => {dispatch({type: "NEXT"})}}>
         Next
