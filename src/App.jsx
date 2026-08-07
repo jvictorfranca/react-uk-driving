@@ -50,31 +50,12 @@ function App() {
     <div className='app-container'>
     <h2>Driving test app</h2>
 
-    <p>
-      <strong> Current Question Index: </strong> {state.currentQuestion}
-    </p>
-
     <div className='quiz-content'>
     {state.submitted ? resultView : questionView}
 
     </div>
 
-    <div style={{display: "flex", gap: "5px", flexWrap: "wrap"}}>
 
-
-      <button onClick={() => {dispatch({type: "NEXT"})}}>
-        Next
-      </button>
-
-        <button onClick={() => {dispatch({type: "PREV"})}}>
-        Prev
-      </button>
-
-        <button onClick={() => {dispatch({type: "SUBMIT"})}}>
-        Submit
-      </button>
-
-    </div>
     </div>
   )
 }

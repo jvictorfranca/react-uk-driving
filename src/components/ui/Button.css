@@ -16,6 +16,12 @@
     color: blue
 }
 
+.outline:disabled {
+    background-color: gray;
+    color: white;
+    border: none;
+    cursor:default;
+}
 
 .outline:hover{
     background-color: gray

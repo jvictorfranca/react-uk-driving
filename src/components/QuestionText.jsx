@@ -3,14 +3,13 @@ const QuestionText = ({text, as= "p"}) => {
     const Tag = as
     
     const pStyle = {
-        fontSize: "10px",
-        marginBottom: "5px"
+        marginBottom: "35px"
     }
 
     const h3Style = {}
     
     return (
-        <Tag>
+        <Tag style={pStyle}>
             {text}
         </Tag>
     )
