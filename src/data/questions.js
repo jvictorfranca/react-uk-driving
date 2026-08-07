@@ -297,9 +297,9 @@ const questions = [
 
 {
   id: 29,
-  type: "image",
+  type: "video",
   question: "What does this traffic signal indicate?",
-  image: "/images/driving_image_29.png",
+  video: "/images/driving_video_29.mp4",
   options: [
     "Proceed without stopping",
     "Obey the traffic light",

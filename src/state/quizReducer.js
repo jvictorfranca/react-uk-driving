@@ -11,7 +11,7 @@ export function quizReducer(state, action, questionsLength) {
         case "PREV":
             return {...state, currentQuestion: Math.max(state.currentQuestion - 1, 0)}
 
-            case "PREV":
+            case "SUBMIT":
             return {...state, submitted: true}
 
 

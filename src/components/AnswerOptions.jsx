@@ -2,7 +2,6 @@ import { Button } from "./ui/Button"
 
 const AnswerOptions = ({options, selectedIndex, onSelect}) => {
     
-    console.log(options)
     return (
         <div>
 
