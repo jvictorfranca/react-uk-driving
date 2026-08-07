@@ -8,6 +8,7 @@ import questions from "./data/questions"
 import { useReducer } from 'react'
 import QuestionView from './components/QuestionView'
 import ProgressBar from './components/ProgressBar'
+import AppBanner from './components/AppBanner'
 
 
 const initialState = {
@@ -49,8 +50,8 @@ function App() {
 
   return (
     <div className='app-container'>
-    <h2>Driving test app</h2>
     <ProgressBar currentQuestion={state.currentQuestion} totalQuestions = {questions.length} />
+    <AppBanner />
     <div className='quiz-content'>
     {state.submitted ? resultView : questionView}
 
