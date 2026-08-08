@@ -9,6 +9,7 @@ import { useReducer } from 'react'
 import QuestionView from './components/QuestionView'
 import ProgressBar from './components/ProgressBar'
 import AppBanner from './components/AppBanner'
+import ResultView from './components/ResultView'
 
 
 const initialState = {
@@ -31,6 +32,9 @@ function App() {
     dispatch({type: "ANSWER", payload: index})
   }
 
+  const score = state.answers.reduce(
+    (acc, answer, idx) => answer === questions[idx].correctAnswer ? acc + 1 : acc, 0)
+
   const questionView =  (
     <QuestionView 
     q={q}
@@ -45,7 +49,7 @@ function App() {
   />)
 
   const resultView = (
-    <></>
+    <ResultView score={score} questions={questions} answers={state.answers}/>
   )
 
   return (
